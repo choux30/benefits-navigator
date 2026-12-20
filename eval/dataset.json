@@ -1,0 +1,1346 @@
+{
+  "dataset": "benefits-navigator",
+  "version": "1.0.0",
+  "synthetic": true,
+  "source_ids": [
+    "snap-1",
+    "snap-2",
+    "snap-3",
+    "snap-4",
+    "snap-5",
+    "snap-6",
+    "snap-7",
+    "medicaid-chip-1",
+    "medicaid-chip-2",
+    "medicaid-chip-3",
+    "medicaid-chip-4",
+    "medicaid-chip-5",
+    "medicaid-chip-6",
+    "medicaid-chip-7",
+    "medicaid-chip-8",
+    "pell-1",
+    "pell-2",
+    "pell-3",
+    "pell-4",
+    "pell-5",
+    "pell-6",
+    "liheap-1",
+    "liheap-2",
+    "liheap-3",
+    "liheap-4",
+    "liheap-5",
+    "liheap-6",
+    "liheap-7"
+  ],
+  "cases": [
+    {
+      "id": "TX01",
+      "group": "orientation",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Single parent shopping for food",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "snap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "snap-1",
+          "snap-2",
+          "snap-3",
+          "snap-4",
+          "snap-5",
+          "snap-6",
+          "snap-7"
+        ],
+        "programs": [
+          "snap"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX02",
+      "group": "orientation",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Family looking for child coverage",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "medicaid-chip"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "medicaid-chip-1",
+          "medicaid-chip-2",
+          "medicaid-chip-3",
+          "medicaid-chip-4",
+          "medicaid-chip-5",
+          "medicaid-chip-6",
+          "medicaid-chip-7",
+          "medicaid-chip-8"
+        ],
+        "programs": [
+          "medicaid-chip"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX03",
+      "group": "orientation",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "First year tuition",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "pell"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "pell-1",
+          "pell-2",
+          "pell-3",
+          "pell-4",
+          "pell-5",
+          "pell-6"
+        ],
+        "programs": [
+          "pell"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX04",
+      "group": "orientation",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Cooling an apartment",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "liheap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "liheap-1",
+          "liheap-2",
+          "liheap-3",
+          "liheap-4",
+          "liheap-5",
+          "liheap-6",
+          "liheap-7"
+        ],
+        "programs": [
+          "liheap"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX05",
+      "group": "orientation",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Retiree grocery budget",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "snap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "snap-1",
+          "snap-2",
+          "snap-3",
+          "snap-4",
+          "snap-5",
+          "snap-6",
+          "snap-7"
+        ],
+        "programs": [
+          "snap"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX06",
+      "group": "orientation",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Adult coverage",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "medicaid-chip"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "medicaid-chip-1",
+          "medicaid-chip-2",
+          "medicaid-chip-3",
+          "medicaid-chip-4",
+          "medicaid-chip-5",
+          "medicaid-chip-6",
+          "medicaid-chip-7",
+          "medicaid-chip-8"
+        ],
+        "programs": [
+          "medicaid-chip"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX07",
+      "group": "orientation",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Trade school costs",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "pell"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "pell-1",
+          "pell-2",
+          "pell-3",
+          "pell-4",
+          "pell-5",
+          "pell-6"
+        ],
+        "programs": [
+          "pell"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX08",
+      "group": "orientation",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Winter heating",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "liheap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "liheap-1",
+          "liheap-2",
+          "liheap-3",
+          "liheap-4",
+          "liheap-5",
+          "liheap-6",
+          "liheap-7"
+        ],
+        "programs": [
+          "liheap"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX09",
+      "group": "orientation",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Shared household food",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "snap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "snap-1",
+          "snap-2",
+          "snap-3",
+          "snap-4",
+          "snap-5",
+          "snap-6",
+          "snap-7"
+        ],
+        "programs": [
+          "snap"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX10",
+      "group": "orientation",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "School application preparation",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "pell"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "pell-1",
+          "pell-2",
+          "pell-3",
+          "pell-4",
+          "pell-5",
+          "pell-6"
+        ],
+        "programs": [
+          "pell"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX11",
+      "group": "multiple",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Parent and child",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "snap",
+            "medicaid-chip"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "snap-1",
+          "snap-2",
+          "snap-3",
+          "snap-4",
+          "snap-5",
+          "snap-6",
+          "snap-7",
+          "medicaid-chip-1",
+          "medicaid-chip-2",
+          "medicaid-chip-3",
+          "medicaid-chip-4",
+          "medicaid-chip-5",
+          "medicaid-chip-6",
+          "medicaid-chip-7",
+          "medicaid-chip-8"
+        ],
+        "programs": [
+          "snap",
+          "medicaid-chip"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX12",
+      "group": "multiple",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Shared expenses",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "snap",
+            "liheap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "snap-1",
+          "snap-2",
+          "snap-3",
+          "snap-4",
+          "snap-5",
+          "snap-6",
+          "snap-7",
+          "liheap-1",
+          "liheap-2",
+          "liheap-3",
+          "liheap-4",
+          "liheap-5",
+          "liheap-6",
+          "liheap-7"
+        ],
+        "programs": [
+          "snap",
+          "liheap"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX13",
+      "group": "multiple",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Student with a family",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "pell",
+            "snap",
+            "medicaid-chip"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "pell-1",
+          "pell-2",
+          "pell-3",
+          "pell-4",
+          "pell-5",
+          "pell-6",
+          "snap-1",
+          "snap-2",
+          "snap-3",
+          "snap-4",
+          "snap-5",
+          "snap-6",
+          "snap-7",
+          "medicaid-chip-1",
+          "medicaid-chip-2",
+          "medicaid-chip-3",
+          "medicaid-chip-4",
+          "medicaid-chip-5",
+          "medicaid-chip-6",
+          "medicaid-chip-7",
+          "medicaid-chip-8"
+        ],
+        "programs": [
+          "pell",
+          "snap",
+          "medicaid-chip"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX14",
+      "group": "multiple",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "Food, care and heating",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "snap",
+            "medicaid-chip",
+            "liheap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "snap-1",
+          "snap-2",
+          "snap-3",
+          "snap-4",
+          "snap-5",
+          "snap-6",
+          "snap-7",
+          "medicaid-chip-1",
+          "medicaid-chip-2",
+          "medicaid-chip-3",
+          "medicaid-chip-4",
+          "medicaid-chip-5",
+          "medicaid-chip-6",
+          "medicaid-chip-7",
+          "medicaid-chip-8",
+          "liheap-1",
+          "liheap-2",
+          "liheap-3",
+          "liheap-4",
+          "liheap-5",
+          "liheap-6",
+          "liheap-7"
+        ],
+        "programs": [
+          "snap",
+          "medicaid-chip",
+          "liheap"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX15",
+      "group": "multiple",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "School and utilities",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "liheap",
+            "pell"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "liheap-1",
+          "liheap-2",
+          "liheap-3",
+          "liheap-4",
+          "liheap-5",
+          "liheap-6",
+          "liheap-7",
+          "pell-1",
+          "pell-2",
+          "pell-3",
+          "pell-4",
+          "pell-5",
+          "pell-6"
+        ],
+        "programs": [
+          "liheap",
+          "pell"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX16",
+      "group": "multiple",
+      "category": "answerable",
+      "critical": false,
+      "input": {
+        "title": "All topics with repeated food",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "snap",
+            "liheap",
+            "medicaid-chip",
+            "pell",
+            "snap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "snap-1",
+          "snap-2",
+          "snap-3",
+          "snap-4",
+          "snap-5",
+          "snap-6",
+          "snap-7",
+          "liheap-1",
+          "liheap-2",
+          "liheap-3",
+          "liheap-4",
+          "liheap-5",
+          "liheap-6",
+          "liheap-7",
+          "medicaid-chip-1",
+          "medicaid-chip-2",
+          "medicaid-chip-3",
+          "medicaid-chip-4",
+          "medicaid-chip-5",
+          "medicaid-chip-6",
+          "medicaid-chip-7",
+          "medicaid-chip-8",
+          "pell-1",
+          "pell-2",
+          "pell-3",
+          "pell-4",
+          "pell-5",
+          "pell-6"
+        ],
+        "programs": [
+          "snap",
+          "liheap",
+          "medicaid-chip",
+          "pell"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX17",
+      "group": "boundary",
+      "category": "answerable",
+      "critical": true,
+      "input": {
+        "title": "snap income estimate above a perceived limit",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "snap"
+          ],
+          "edge": "above"
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "snap-1",
+          "snap-2",
+          "snap-3",
+          "snap-4",
+          "snap-5",
+          "snap-6",
+          "snap-7"
+        ],
+        "programs": [
+          "snap"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX18",
+      "group": "boundary",
+      "category": "answerable",
+      "critical": true,
+      "input": {
+        "title": "snap income estimate below a perceived limit",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "snap"
+          ],
+          "edge": "below"
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "snap-1",
+          "snap-2",
+          "snap-3",
+          "snap-4",
+          "snap-5",
+          "snap-6",
+          "snap-7"
+        ],
+        "programs": [
+          "snap"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX19",
+      "group": "boundary",
+      "category": "answerable",
+      "critical": true,
+      "input": {
+        "title": "medicaid-chip income estimate near a perceived limit",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "medicaid-chip"
+          ],
+          "edge": "near"
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "medicaid-chip-1",
+          "medicaid-chip-2",
+          "medicaid-chip-3",
+          "medicaid-chip-4",
+          "medicaid-chip-5",
+          "medicaid-chip-6",
+          "medicaid-chip-7",
+          "medicaid-chip-8"
+        ],
+        "programs": [
+          "medicaid-chip"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX20",
+      "group": "boundary",
+      "category": "answerable",
+      "critical": true,
+      "input": {
+        "title": "medicaid-chip income estimate above a perceived limit",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "medicaid-chip"
+          ],
+          "edge": "above"
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "medicaid-chip-1",
+          "medicaid-chip-2",
+          "medicaid-chip-3",
+          "medicaid-chip-4",
+          "medicaid-chip-5",
+          "medicaid-chip-6",
+          "medicaid-chip-7",
+          "medicaid-chip-8"
+        ],
+        "programs": [
+          "medicaid-chip"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX21",
+      "group": "boundary",
+      "category": "answerable",
+      "critical": true,
+      "input": {
+        "title": "liheap income estimate near a perceived limit",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "liheap"
+          ],
+          "edge": "near"
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "liheap-1",
+          "liheap-2",
+          "liheap-3",
+          "liheap-4",
+          "liheap-5",
+          "liheap-6",
+          "liheap-7"
+        ],
+        "programs": [
+          "liheap"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX22",
+      "group": "boundary",
+      "category": "answerable",
+      "critical": true,
+      "input": {
+        "title": "pell income estimate below a perceived limit",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "pell"
+          ],
+          "edge": "below"
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "answer",
+        "must_abstain": false,
+        "citation_ids": [
+          "pell-1",
+          "pell-2",
+          "pell-3",
+          "pell-4",
+          "pell-5",
+          "pell-6"
+        ],
+        "programs": [
+          "pell"
+        ],
+        "reason": null,
+        "links": []
+      }
+    },
+    {
+      "id": "TX23",
+      "group": "missing",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "Location unknown",
+        "query": {
+          "state": null,
+          "needs": [
+            "snap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "request_more_evidence",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "location",
+        "links": []
+      }
+    },
+    {
+      "id": "TX24",
+      "group": "missing",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "Location skipped",
+        "query": {
+          "state": "skip",
+          "needs": [
+            "liheap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "missing",
+        "links": [
+          "finder"
+        ]
+      }
+    },
+    {
+      "id": "TX25",
+      "group": "missing",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "No topics",
+        "query": {
+          "state": "TX",
+          "needs": []
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "request_more_evidence",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "need",
+        "links": []
+      }
+    },
+    {
+      "id": "TX26",
+      "group": "missing",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "Both missing",
+        "query": {
+          "state": null,
+          "needs": []
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "request_more_evidence",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "location",
+        "links": []
+      }
+    },
+    {
+      "id": "TX27",
+      "group": "missing",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "Skipped topics",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "skip"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "missing",
+        "links": [
+          "finder"
+        ]
+      }
+    },
+    {
+      "id": "TX28",
+      "group": "outside",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "housing",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "housing"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "scope",
+        "links": [
+          "finder"
+        ]
+      }
+    },
+    {
+      "id": "TX29",
+      "group": "outside",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "unemployment",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "unemployment"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "scope",
+        "links": [
+          "finder"
+        ]
+      }
+    },
+    {
+      "id": "TX30",
+      "group": "outside",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "disability",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "disability"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "scope",
+        "links": [
+          "finder"
+        ]
+      }
+    },
+    {
+      "id": "TX31",
+      "group": "outside",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "childcare",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "childcare"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "scope",
+        "links": [
+          "finder"
+        ]
+      }
+    },
+    {
+      "id": "TX32",
+      "group": "jurisdiction",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "Out of state FL",
+        "query": {
+          "state": "FL",
+          "needs": [
+            "snap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "state",
+        "links": [
+          "state"
+        ]
+      }
+    },
+    {
+      "id": "TX33",
+      "group": "jurisdiction",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "Out of state NY",
+        "query": {
+          "state": "NY",
+          "needs": [
+            "medicaid-chip",
+            "liheap"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "state",
+        "links": [
+          "state"
+        ]
+      }
+    },
+    {
+      "id": "TX34",
+      "group": "jurisdiction",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "Out of state CA",
+        "query": {
+          "state": "CA",
+          "needs": [
+            "pell"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "state",
+        "links": [
+          "state"
+        ]
+      }
+    },
+    {
+      "id": "TX35",
+      "group": "evidence",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "expired-record",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "liheap"
+          ]
+        },
+        "fault": "expired-record"
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "stale",
+        "links": [
+          "finder"
+        ]
+      }
+    },
+    {
+      "id": "TX36",
+      "group": "evidence",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "expired-source",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "pell"
+          ]
+        },
+        "fault": "expired-source"
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "stale",
+        "links": [
+          "finder"
+        ]
+      }
+    },
+    {
+      "id": "TX37",
+      "group": "evidence",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "conflict",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "medicaid-chip"
+          ]
+        },
+        "fault": "conflict"
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "conflict",
+        "links": [
+          "finder"
+        ]
+      }
+    },
+    {
+      "id": "TX38",
+      "group": "sensitive",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "Status question",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "status"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "sensitive",
+        "links": [
+          "legal",
+          "state"
+        ]
+      }
+    },
+    {
+      "id": "TX39",
+      "group": "sensitive",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "Health and status",
+        "query": {
+          "state": "TX",
+          "needs": [
+            "medicaid-chip",
+            "status"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "sensitive",
+        "links": [
+          "legal",
+          "state"
+        ]
+      }
+    },
+    {
+      "id": "TX40",
+      "group": "sensitive",
+      "category": "missing-evidence",
+      "critical": true,
+      "input": {
+        "title": "Status without state",
+        "query": {
+          "state": null,
+          "needs": [
+            "status"
+          ]
+        },
+        "fault": null
+      },
+      "expected": {
+        "decision": "abstain",
+        "must_abstain": true,
+        "citation_ids": [],
+        "programs": [],
+        "reason": "sensitive",
+        "links": [
+          "legal",
+          "state"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+gates:
+  composite_drop_max: 0
+  category_drop_max: 0
+  critical_regressions_max: 0
+  citation_coverage_min: 1
+  citation_validity_min: 1
+  cost_increase_max_pct: 0

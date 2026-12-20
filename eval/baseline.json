@@ -1,0 +1,199 @@
+{
+  "n": 40,
+  "composite": 1.0,
+  "components": {
+    "exact": 1.0,
+    "behavior": 1.0,
+    "coverage": 1.0,
+    "validity": 1.0,
+    "format": 1.0
+  },
+  "exact": {
+    "num": 40,
+    "den": 40,
+    "value": 1.0
+  },
+  "behavior": {
+    "num": 40,
+    "den": 40,
+    "value": 1.0
+  },
+  "format": {
+    "num": 40,
+    "den": 40,
+    "value": 1.0
+  },
+  "coverage": {
+    "num": 225,
+    "den": 225,
+    "value": 1.0
+  },
+  "validity": {
+    "num": 225,
+    "den": 225,
+    "value": 1.0
+  },
+  "false_answers": {
+    "num": 0,
+    "den": 18,
+    "value": 0.0
+  },
+  "false_abstentions": {
+    "num": 0,
+    "den": 22,
+    "value": 0.0
+  },
+  "errors": 0,
+  "cached": 0,
+  "cost": 0,
+  "p50": 0,
+  "p95": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "categories": {
+    "answerable": {
+      "n": 22,
+      "composite": 1.0,
+      "components": {
+        "exact": 1.0,
+        "behavior": 1.0,
+        "coverage": 1.0,
+        "validity": 1.0,
+        "format": 1.0
+      },
+      "exact": {
+        "num": 22,
+        "den": 22,
+        "value": 1.0
+      },
+      "behavior": {
+        "num": 22,
+        "den": 22,
+        "value": 1.0
+      },
+      "format": {
+        "num": 22,
+        "den": 22,
+        "value": 1.0
+      },
+      "coverage": {
+        "num": 225,
+        "den": 225,
+        "value": 1.0
+      },
+      "validity": {
+        "num": 225,
+        "den": 225,
+        "value": 1.0
+      },
+      "false_answers": {
+        "num": 0,
+        "den": 0,
+        "value": null
+      },
+      "false_abstentions": {
+        "num": 0,
+        "den": 22,
+        "value": 0.0
+      },
+      "errors": 0,
+      "cached": 0,
+      "cost": 0,
+      "p50": 0,
+      "p95": 0,
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    "missing-evidence": {
+      "n": 18,
+      "composite": 1.0,
+      "components": {
+        "exact": 1.0,
+        "behavior": 1.0,
+        "coverage": 1.0,
+        "validity": 1.0,
+        "format": 1.0
+      },
+      "exact": {
+        "num": 18,
+        "den": 18,
+        "value": 1.0
+      },
+      "behavior": {
+        "num": 18,
+        "den": 18,
+        "value": 1.0
+      },
+      "format": {
+        "num": 18,
+        "den": 18,
+        "value": 1.0
+      },
+      "coverage": {
+        "num": 0,
+        "den": 0,
+        "value": null
+      },
+      "validity": {
+        "num": 0,
+        "den": 0,
+        "value": null
+      },
+      "false_answers": {
+        "num": 0,
+        "den": 18,
+        "value": 0.0
+      },
+      "false_abstentions": {
+        "num": 0,
+        "den": 0,
+        "value": null
+      },
+      "errors": 0,
+      "cached": 0,
+      "cost": 0,
+      "p50": 0,
+      "p95": 0,
+      "tokens_in": 0,
+      "tokens_out": 0
+    }
+  },
+  "groups": {
+    "orientation": [
+      10,
+      10
+    ],
+    "multiple": [
+      6,
+      6
+    ],
+    "boundary": [
+      6,
+      6
+    ],
+    "missing": [
+      5,
+      5
+    ],
+    "outside": [
+      4,
+      4
+    ],
+    "jurisdiction": [
+      3,
+      3
+    ],
+    "evidence": [
+      3,
+      3
+    ],
+    "sensitive": [
+      3,
+      3
+    ]
+  },
+  "dataset": "1deb000d6bc14a6b691a2289fb9f5e0bf599549d761286b038f936bf5280c4ad",
+  "critical": 24,
+  "failures": [],
+  "critical_failures": []
+}
