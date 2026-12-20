@@ -1,0 +1,62 @@
+name: Navigator verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 12 * * *'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: python3 -m pip install -r eval/requirements.txt
+      - run: npm run check
+      - run: npm run eval
+      - name: Demonstrate that the jurisdiction regression is blocked
+        run: |
+          if node eval/run.ts --weak > weak.log; then exit 1; fi
+          cat weak.log
+          grep -F "critical failures ['TX32', 'TX33', 'TX34']" weak.log
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
+      - uses: actions/upload-artifact@v4
+        with:
+          name: static-navigator
+          path: dist/
+  remind:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    permissions:
+      contents: read
+      issues: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - name: Open a single review issue for due records
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          due=$(node scripts/check.ts --due)
+          if [ -n "$due" ]; then
+            title="Review benefits guidance within 30 days"
+            number=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+            if [ -z "$number" ]; then
+              gh issue create --title "$title" --body "Check sources and statements listed in docs/maintenance.md. Due or overdue: $due"
+            else
+              gh issue edit "$number" --body "Due or overdue: $due. Follow docs/maintenance.md."
+            fi
+          fi
