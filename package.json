@@ -1,0 +1,31 @@
+{
+  "name": "benefits-navigator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome lint src app scripts tests",
+    "test": "node --test tests/*.test.ts",
+    "check": "npm run typecheck && npm run lint && npm test && npm run freshness && npm run build",
+    "demo": "node scripts/cli.ts",
+    "eval": "node eval/run.ts",
+    "freshness": "node scripts/check.ts",
+    "e2e": "playwright test",
+    "start": "npm run build && python3 -m http.server 4173 --bind 127.0.0.1 -d dist"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.11.1",
+    "@biomejs/biome": "2.3.11",
+    "@playwright/test": "1.57.0",
+    "@types/node": "24.10.1",
+    "ajv": "8.17.1",
+    "esbuild": "0.27.2",
+    "playwright-core": "1.57.0",
+    "typescript": "5.9.3"
+  }
+}
