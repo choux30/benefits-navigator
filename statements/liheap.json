@@ -1,0 +1,93 @@
+[
+  {
+    "id": "liheap-1",
+    "program": "liheap",
+    "topic": "summary",
+    "jurisdiction": "US",
+    "text": "The Low Income Home Energy Assistance Program (LIHEAP) can help pay heating or cooling bills.",
+    "source": "energy",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "liheap-2",
+    "program": "liheap",
+    "topic": "why",
+    "jurisdiction": "US",
+    "text": "Each state sets its own rules for income-based energy help.",
+    "source": "energy",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "liheap-3",
+    "program": "liheap",
+    "topic": "why",
+    "jurisdiction": "TX",
+    "text": "Texas brings this help together under the Comprehensive Energy Assistance Program.",
+    "source": "power",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "liheap-4",
+    "program": "liheap",
+    "topic": "why",
+    "jurisdiction": "TX",
+    "text": "Local providers may run out of funds.",
+    "source": "local",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "liheap-5",
+    "program": "liheap",
+    "topic": "gather",
+    "jurisdiction": "TX",
+    "text": "A copy of the current utility bill.",
+    "source": "bills",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "liheap-6",
+    "program": "liheap",
+    "topic": "gather",
+    "jurisdiction": "TX",
+    "text": "Recent proof of income, if available.",
+    "source": "bills",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "liheap-7",
+    "program": "liheap",
+    "topic": "apply",
+    "jurisdiction": "TX",
+    "text": "Choose utility bill help and enter a city or county to find a local provider.",
+    "source": "local",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  }
+]

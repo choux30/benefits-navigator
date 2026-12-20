@@ -1,0 +1,80 @@
+[
+  {
+    "id": "pell-1",
+    "program": "pell",
+    "topic": "summary",
+    "jurisdiction": "US",
+    "text": "A Federal Pell Grant helps pay for college or career school.",
+    "source": "pell",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "pell-2",
+    "program": "pell",
+    "topic": "why",
+    "jurisdiction": "US",
+    "text": "Most grants go to students with high financial need who are working toward a first degree.",
+    "source": "pell",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "pell-3",
+    "program": "pell",
+    "topic": "why",
+    "jurisdiction": "US",
+    "text": "The maximum grant can change each school year.",
+    "source": "pell",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "pell-4",
+    "program": "pell",
+    "topic": "gather",
+    "jurisdiction": "US",
+    "text": "A list of schools the student is considering.",
+    "source": "school-list",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "pell-5",
+    "program": "pell",
+    "topic": "gather",
+    "jurisdiction": "US",
+    "text": "Current savings and checking balances, if the form asks about assets.",
+    "source": "school-list",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "pell-6",
+    "program": "pell",
+    "topic": "apply",
+    "jurisdiction": "US",
+    "text": "Complete the Free Application for Federal Student Aid (FAFSA) for the year the student plans to attend.",
+    "source": "pell",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  }
+]

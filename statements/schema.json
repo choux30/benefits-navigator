@@ -1,0 +1,80 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "jurisdiction": {
+      "type": "string",
+      "enum": [
+        "US",
+        "TX"
+      ]
+    },
+    "program": {
+      "type": "string",
+      "enum": [
+        "snap",
+        "medicaid-chip",
+        "pell",
+        "liheap"
+      ]
+    },
+    "topic": {
+      "type": "string",
+      "enum": [
+        "summary",
+        "why",
+        "gather",
+        "apply",
+        "help"
+      ]
+    },
+    "checked_on": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "review_by": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "effective_from": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "effective_until": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "conflict": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "id",
+    "source",
+    "text",
+    "jurisdiction",
+    "program",
+    "topic",
+    "checked_on",
+    "review_by",
+    "effective_from",
+    "effective_until",
+    "conflict"
+  ],
+  "additionalProperties": false
+}

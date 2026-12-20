@@ -1,0 +1,93 @@
+[
+  {
+    "id": "snap-1",
+    "program": "snap",
+    "topic": "summary",
+    "jurisdiction": "US",
+    "text": "The Supplemental Nutrition Assistance Program (SNAP) helps people with low incomes buy food.",
+    "source": "food",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "snap-2",
+    "program": "snap",
+    "topic": "why",
+    "jurisdiction": "TX",
+    "text": "Texas lists monthly income guidelines by family size.",
+    "source": "food-tx",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "snap-3",
+    "program": "snap",
+    "topic": "why",
+    "jurisdiction": "TX",
+    "text": "Household expenses can affect the amount of food assistance.",
+    "source": "food-tx",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "snap-4",
+    "program": "snap",
+    "topic": "gather",
+    "jurisdiction": "TX",
+    "text": "Recent pay stubs or a statement from an employer, if working.",
+    "source": "proof",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "snap-5",
+    "program": "snap",
+    "topic": "gather",
+    "jurisdiction": "TX",
+    "text": "The latest statement for each bank account, if requested.",
+    "source": "proof",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "snap-6",
+    "program": "snap",
+    "topic": "apply",
+    "jurisdiction": "TX",
+    "text": "Use the Your Texas Benefits link on the state food benefits page.",
+    "source": "food-tx",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  },
+  {
+    "id": "snap-7",
+    "program": "snap",
+    "topic": "help",
+    "jurisdiction": "TX",
+    "text": "For help with a Texas benefits application, call 2-1-1 and choose option 2.",
+    "source": "contacts",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "effective_from": "2026-12-20",
+    "effective_until": null,
+    "conflict": false
+  }
+]
