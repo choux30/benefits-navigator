@@ -1,0 +1,249 @@
+{
+  "food": {
+    "publisher": "USA.gov",
+    "title": "How to apply for food stamps",
+    "url": "https://www.usa.gov/food-stamps",
+    "jurisdiction": "US",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "snap"
+    ],
+    "statements": [
+      "snap-1"
+    ]
+  },
+  "food-tx": {
+    "publisher": "Texas Health and Human Services",
+    "title": "SNAP food benefits",
+    "url": "https://www.hhs.texas.gov/services/food/snap-food-benefits",
+    "jurisdiction": "TX",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "snap"
+    ],
+    "statements": [
+      "snap-2",
+      "snap-3",
+      "snap-6"
+    ]
+  },
+  "proof": {
+    "publisher": "Texas Health and Human Services",
+    "title": "Benefits application next steps",
+    "url": "https://www.hhs.texas.gov/services/questions-about-your-benefits/benefits-application-next-steps",
+    "jurisdiction": "TX",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "snap",
+      "medicaid-chip"
+    ],
+    "statements": [
+      "snap-4",
+      "snap-5",
+      "medicaid-chip-5",
+      "medicaid-chip-6"
+    ]
+  },
+  "health": {
+    "publisher": "HealthCare.gov",
+    "title": "Medicaid and CHIP coverage",
+    "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+    "jurisdiction": "US",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "medicaid-chip"
+    ],
+    "statements": [
+      "medicaid-chip-1",
+      "medicaid-chip-7"
+    ]
+  },
+  "state-rules": {
+    "publisher": "HealthCare.gov",
+    "title": "How state rules vary",
+    "url": "https://www.healthcare.gov/medicaid-chip/medicaid-expansion-and-you/",
+    "jurisdiction": "US",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "medicaid-chip"
+    ],
+    "statements": [
+      "medicaid-chip-3",
+      "medicaid-chip-4"
+    ]
+  },
+  "kids": {
+    "publisher": "Texas Health and Human Services",
+    "title": "Programs for children and families",
+    "url": "https://www.hhs.texas.gov/services/health/medicaid-chip/medicaid-chip-programs-services/programs-children-adults-disabilities/programs-children-families",
+    "jurisdiction": "TX",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "medicaid-chip"
+    ],
+    "statements": [
+      "medicaid-chip-2"
+    ]
+  },
+  "pell": {
+    "publisher": "Federal Student Aid",
+    "title": "Federal Pell Grants",
+    "url": "https://studentaid.gov/articles/dont-miss-out-on-pell-grants/",
+    "jurisdiction": "US",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "pell"
+    ],
+    "statements": [
+      "pell-1",
+      "pell-2",
+      "pell-3",
+      "pell-6"
+    ]
+  },
+  "school-list": {
+    "publisher": "Federal Student Aid",
+    "title": "Student application checklist",
+    "url": "https://studentaid.gov/articles/things-you-need-for-fafsa/",
+    "jurisdiction": "US",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "pell"
+    ],
+    "statements": [
+      "pell-4",
+      "pell-5"
+    ]
+  },
+  "fafsa": {
+    "publisher": "Federal Student Aid",
+    "title": "Federal student aid application",
+    "url": "https://studentaid.gov/h/apply-for-aid/fafsa",
+    "jurisdiction": "US",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "pell"
+    ],
+    "statements": []
+  },
+  "energy": {
+    "publisher": "USA.gov",
+    "title": "Get help with energy bills",
+    "url": "https://www.usa.gov/help-with-energy-bills",
+    "jurisdiction": "US",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "liheap"
+    ],
+    "statements": [
+      "liheap-1",
+      "liheap-2"
+    ]
+  },
+  "power": {
+    "publisher": "Texas Department of Housing and Community Affairs",
+    "title": "Comprehensive Energy Assistance Program",
+    "url": "https://www.tdhca.texas.gov/comprehensive-energy-assistance-program-ceap",
+    "jurisdiction": "TX",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "liheap"
+    ],
+    "statements": [
+      "liheap-3"
+    ]
+  },
+  "bills": {
+    "publisher": "Texas Department of Housing and Community Affairs",
+    "title": "Energy assistance file checklist (PDF)",
+    "url": "https://www.tdhca.texas.gov/sites/default/files/community-affairs/ceap/docs/CEAP-ClientFileChecklist_0.pdf",
+    "jurisdiction": "TX",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "liheap"
+    ],
+    "statements": [
+      "liheap-5",
+      "liheap-6"
+    ]
+  },
+  "local": {
+    "publisher": "Texas Department of Housing and Community Affairs",
+    "title": "Help for Texans",
+    "url": "https://www.tdhca.texas.gov/help-for-texans",
+    "jurisdiction": "TX",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "liheap"
+    ],
+    "statements": [
+      "liheap-4",
+      "liheap-7"
+    ]
+  },
+  "contacts": {
+    "publisher": "Texas Health and Human Services",
+    "title": "Help with benefits",
+    "url": "https://www.hhs.texas.gov/contact",
+    "jurisdiction": "TX",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "snap",
+      "medicaid-chip"
+    ],
+    "statements": [
+      "snap-7",
+      "medicaid-chip-8"
+    ]
+  },
+  "state": {
+    "publisher": "USA.gov",
+    "title": "Find your state social service agency",
+    "url": "https://www.usa.gov/state-social-services",
+    "jurisdiction": "US",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "routing"
+    ],
+    "statements": []
+  },
+  "finder": {
+    "publisher": "USA.gov",
+    "title": "Find government benefits",
+    "url": "https://www.usa.gov/benefit-finder",
+    "jurisdiction": "US",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "routing"
+    ],
+    "statements": []
+  },
+  "legal": {
+    "publisher": "U.S. Citizenship and Immigration Services",
+    "title": "Find qualified immigration help",
+    "url": "https://www.uscis.gov/legaladvice",
+    "jurisdiction": "US",
+    "checked_on": "2026-12-20",
+    "review_by": "2027-03-20",
+    "programs": [
+      "routing"
+    ],
+    "statements": []
+  }
+}
